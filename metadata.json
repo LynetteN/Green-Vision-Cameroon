@@ -1,0 +1,8 @@
+{
+  "name": "GreenVision Cameroon",
+  "description": "AI-powered plant disease detection for Cassava and Huckleberry crops in Cameroon.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
