@@ -354,7 +354,7 @@ const LiveAssistant: React.FC<LiveAssistantProps> = ({ onClose }) => {
   };
 
   return (
-    <div className="fixed inset-0 bg-gradient-to-b from-[#1A3C23] to-[#2D4E35] z-50 flex flex-col items-center justify-between py-12 px-6">
+    <div className="fixed inset-0 w-full max-w-md mx-auto left-0 right-0 bg-gradient-to-b from-[#1A3C23] to-[#2D4E35] z-50 flex flex-col items-center justify-between py-12 px-6 shadow-2xl">
       
       {/* Header */}
       <div className="w-full flex justify-between items-center">

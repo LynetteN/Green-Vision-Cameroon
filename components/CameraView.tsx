@@ -78,7 +78,7 @@ const CameraView: React.FC<CameraViewProps> = ({ onClose, onAnalysisComplete }) 
   };
 
   return (
-    <div className="fixed inset-0 bg-black z-50 flex flex-col">
+    <div className="fixed inset-0 w-full max-w-md mx-auto left-0 right-0 bg-black z-50 flex flex-col shadow-2xl">
       {/* Top Controls */}
       <div className="absolute top-0 left-0 right-0 p-4 flex justify-between items-center z-20">
         <div className="bg-[#3E5C43] px-3 py-1 rounded-full flex items-center gap-2">
